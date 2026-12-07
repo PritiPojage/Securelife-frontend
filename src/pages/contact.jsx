@@ -48,7 +48,7 @@ function Contact() {
         <div className="contact-info">
           <h2>Talk to us</h2>
           <p>📞 1800-000-0000 (toll free)</p>
-          <p>✉️ help@safenest.example</p>
+          <p>✉️ help@securelife.example</p>
           <p>📍 FC Road, Pune, Maharashtra</p>
           <p>🕘 Monday to Saturday, 9 AM to 7 PM</p>
         </div>

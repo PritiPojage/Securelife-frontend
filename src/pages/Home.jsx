@@ -48,7 +48,7 @@ function Home() {
             <p>Protection, made easier.</p>
           </div>
         </div>
-        <div className="hero-stats" aria-label="SafeNest benefits">
+        <div className="hero-stats" aria-label="Securelife benefits">
           <div><strong>5</strong><span>cover types</span></div>
           <div><strong>Clear</strong><span>plan details</span></div>
           <div><strong>Simple</strong><span>enquiries</span></div>

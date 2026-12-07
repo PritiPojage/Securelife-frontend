@@ -5,7 +5,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-inner">
         <div className="footer-brand">
-          <h2>🛡️ SafeNest</h2>
+          <h2>🛡️ Securelife</h2>
           <p>Simple insurance for everyday families. Clear plans, honest advice and fast claims.</p>
         </div>
 
@@ -20,13 +20,13 @@ function Footer() {
         <div className="footer-contact">
           <h3>Need help?</h3>
           <p>📞 1800-000-0000</p>
-          <p>✉️ help@safenest.example</p>
+          <p>✉️ help@securelife.example</p>
           <p>Mon to Sat, 9 AM to 7 PM</p>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <span>© 2026 SafeNest Insurance</span>
+        <span>© 2026 Securelife Insurance</span>
         <span>Student project: all plans and numbers are examples.</span>
       </div>
     </footer>

@@ -1,5 +1,4 @@
-// Small DEMO backend for the SafeNest website.
-// Data is kept in memory, so it resets when you restart the server.
+
 import express from "express";
 import cors from "cors";
 import jwt from "jsonwebtoken";
@@ -9,7 +8,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const SECRET = process.env.JWT_SECRET || "safenest-demo-secret";
+const SECRET = process.env.JWT_SECRET || "securelife-demo-secret";
 const PORT = process.env.PORT || 5000;
 
 function hashPassword(password, salt = crypto.randomBytes(8).toString("hex")) {
@@ -20,9 +19,9 @@ function checkPassword(password, stored) {
   return hashPassword(password, salt) === stored;
 }
 
-// One admin account is created for you: admin@safenest.com / admin123
+
 const users = [
-  { id: 1, name: "Admin", email: "admin@safenest.com", password: hashPassword("admin123"), role: "admin" },
+  { id: 1, name: "Admin", email: "admin@securelife.local", password: hashPassword("admin123"), role: "admin" },
 ];
 
 let nextPlanId = 7;
@@ -113,4 +112,4 @@ app.post("/api/enquiries", (req, res) => {
   res.status(201).json({ message: "Thank you! An advisor will contact you soon." });
 });
 
-app.listen(PORT, () => console.log(`SafeNest server running on http://localhost:${PORT}`));
+app.listen(PORT, () => console.log(`securelife server running on http://localhost:${PORT}`));

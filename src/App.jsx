@@ -101,7 +101,7 @@ function AuthScreen({ mode, onLogin }) {
       <section className="auth-card" aria-labelledby="auth-title">
         <aside className="auth-aside">
           <span className="auth-icon" aria-hidden="true">🛡️</span>
-          <h2>SafeNest</h2>
+          <h2>Securelife</h2>
           <p>Simple protection for the people and plans that matter most.</p>
         </aside>
 
@@ -131,7 +131,7 @@ function AuthScreen({ mode, onLogin }) {
             <h1 id="auth-title">{isRegister ? "Create account" : "Welcome back"}</h1>
             <p>
               {isRegister
-                ? "Join SafeNest and protect the people you love."
+                ? "Join Securelife and protect the people you love."
                 : "Sign in to continue exploring insurance plans."}
             </p>
           </div>

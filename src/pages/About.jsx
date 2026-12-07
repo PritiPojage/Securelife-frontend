@@ -2,7 +2,7 @@ function About() {
   return (
     <>
       <section className="banner about-banner">
-        <h1>About SafeNest</h1>
+        <h1>About Securelife</h1>
         <p>Insurance without the jargon.</p>
       </section>
 
@@ -10,7 +10,7 @@ function About() {
         <div className="left-content">
           <h2>Who we are</h2>
           <p>
-            SafeNest helps ordinary families understand and buy insurance without stress.
+            Securelife helps ordinary families understand and buy insurance without stress.
             We explain every plan in simple words, answer your questions patiently and stay
             with you when you need to make a claim.
           </p>

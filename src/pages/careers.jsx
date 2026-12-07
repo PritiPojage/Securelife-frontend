@@ -4,7 +4,7 @@ const jobs = [
   { id: 1, title: "Insurance Advisor", team: "Sales", place: "Pune", text: "Help families choose the right plan and explain it in simple words." },
   { id: 2, title: "Claims Executive", team: "Support", place: "Mumbai", text: "Guide customers through claims quickly and kindly." },
   { id: 3, title: "Customer Care Associate", team: "Support", place: "Remote", text: "Answer customer calls and messages with patience." },
-  { id: 4, title: "React Developer", team: "Tech", place: "Pune", text: "Build and improve the SafeNest website and customer app." },
+  { id: 4, title: "React Developer", team: "Tech", place: "Pune", text: "Build and improve the Securelife website and customer app." },
 ];
 
 const teams = ["All", "Sales", "Support", "Tech"];
@@ -45,7 +45,7 @@ function Careers() {
               </div>
               <a
                 className="primary-button"
-                href={`mailto:careers@safenest.example?subject=Application for ${job.title}`}
+                href={`mailto:careers@securelife.example?subject=Application for ${job.title}`}
               >
                 Apply
               </a>
