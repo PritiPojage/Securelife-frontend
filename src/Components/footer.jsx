@@ -27,7 +27,7 @@ function Footer() {
 
       <div className="footer-bottom">
         <span>© 2026 Securelife Insurance</span>
-        <span>Student project: all plans and numbers are examples.</span>
+        
       </div>
     </footer>
   );
